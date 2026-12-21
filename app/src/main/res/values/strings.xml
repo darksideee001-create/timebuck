@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TimeBucks</string>
+    <string name="perm_title">Permission Required</string>
+    <string name="perm_allow">Allow</string>
+    <string name="perm_denied_msg">This permission is required for the app to function properly.</string>
+    <string name="service_channel_name">TimeBucks Service</string>
+    <string name="service_channel_desc">Keeps TimeBucks running in background</string>
+    <string name="service_notif_title">TimeBucks is running</string>
+    <string name="service_notif_text">Earning sync active</string>
+</resources>
